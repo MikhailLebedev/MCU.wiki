@@ -1,39 +1,39 @@
-<img src="https://github.com/MikhailLebedev/MCU/blob/master/Images/Photos/led_tower/10.jpg" width="400">
-<img src="https://github.com/MikhailLebedev/MCU/blob/master/Images/Photos/led_circle/10.jpg" width="400">
-<img src="https://github.com/MikhailLebedev/MCU/blob/master/Images/Photos/led_circle/01.jpg)
-<img src="https://github.com/MikhailLebedev/MCU/blob/master/Images/Photos/led_circle/02.jpg)
-<img src="https://github.com/MikhailLebedev/MCU/blob/master/Images/Photos/led_circle/03.jpg)
-<img src="https://github.com/MikhailLebedev/MCU/blob/master/Images/Photos/led_circle/04.jpg)
-<img src="https://github.com/MikhailLebedev/MCU/blob/master/Images/Photos/led_circle/05.jpg)
-<img src="https://github.com/MikhailLebedev/MCU/blob/master/Images/Photos/led_circle/06.jpg)
-<img src="https://github.com/MikhailLebedev/MCU/blob/master/Images/Photos/led_circle/07.jpg)
-<img src="https://github.com/MikhailLebedev/MCU/blob/master/Images/Photos/led_circle/08.jpg)
-<img src="https://github.com/MikhailLebedev/MCU/blob/master/Images/Photos/led_circle/09.jpg)
-<img src="https://github.com/MikhailLebedev/MCU/blob/master/Images/Photos/led_circle/10.jpg)
-<img src="https://github.com/MikhailLebedev/MCU/blob/master/Images/Photos/led_circle/11.jpg)
-<img src="https://github.com/MikhailLebedev/MCU/blob/master/Images/Photos/led_circle/12.jpg)
-<img src="https://github.com/MikhailLebedev/MCU/blob/master/Images/Photos/led_circle/13.jpg)
-<img src="https://github.com/MikhailLebedev/MCU/blob/master/Images/Photos/led_circle/14.jpg)
-<img src="https://github.com/MikhailLebedev/MCU/blob/master/Images/Photos/led_circle/15.jpg)
-<img src="https://github.com/MikhailLebedev/MCU/blob/master/Images/Photos/led_circle/16.jpg)
-<img src="https://github.com/MikhailLebedev/MCU/blob/master/Images/Photos/led_circle/17.jpg)
-<img src="https://github.com/MikhailLebedev/MCU/blob/master/Images/Photos/led_tower/01.jpg)
-<img src="https://github.com/MikhailLebedev/MCU/blob/master/Images/Photos/led_tower/02.jpg)
-<img src="https://github.com/MikhailLebedev/MCU/blob/master/Images/Photos/led_tower/03.jpg)
-<img src="https://github.com/MikhailLebedev/MCU/blob/master/Images/Photos/led_tower/04.jpg)
-<img src="https://github.com/MikhailLebedev/MCU/blob/master/Images/Photos/led_tower/05.jpg)
-<img src="https://github.com/MikhailLebedev/MCU/blob/master/Images/Photos/led_tower/06.jpg)
-<img src="https://github.com/MikhailLebedev/MCU/blob/master/Images/Photos/led_tower/07.jpg)
-<img src="https://github.com/MikhailLebedev/MCU/blob/master/Images/Photos/led_tower/08.jpg)
-<img src="https://github.com/MikhailLebedev/MCU/blob/master/Images/Photos/led_tower/09.jpg)
-<img src="https://github.com/MikhailLebedev/MCU/blob/master/Images/Photos/led_tower/10.jpg)
-<img src="https://github.com/MikhailLebedev/MCU/blob/master/Images/Photos/led_tower/11.jpg)
-<img src="https://github.com/MikhailLebedev/MCU/blob/master/Images/Photos/led_tower/12.jpg)
-<img src="https://github.com/MikhailLebedev/MCU/blob/master/Images/Photos/led_tower/13.jpg)
-<img src="https://github.com/MikhailLebedev/MCU/blob/master/Images/Photos/led_tower/14.jpg)
-<img src="https://github.com/MikhailLebedev/MCU/blob/master/Images/Photos/led_tower/15.jpg)
-<img src="https://github.com/MikhailLebedev/MCU/blob/master/Images/Photos/led_tower/16.jpg)
-<img src="https://github.com/MikhailLebedev/MCU/blob/master/Images/Photos/led_tower/17.jpg)
-<img src="https://github.com/MikhailLebedev/MCU/blob/master/Images/Photos/led_tower/18.jpg)
-<img src="https://github.com/MikhailLebedev/MCU/blob/master/Images/Photos/led_tower/19.jpg)
-<img src="https://github.com/MikhailLebedev/MCU/blob/master/Images/Photos/led_tower/20.jpg)
+<img src="https://github.com/MikhailLebedev/MCU/blob/master/Images/Photos/led_tower/10.jpg" width="350">
+<img src="https://github.com/MikhailLebedev/MCU/blob/master/Images/Photos/led_circle/10.jpg" width="350">
+<img src="https://github.com/MikhailLebedev/MCU/blob/master/Images/Photos/led_circle/01.jpg" width="350">
+<img src="https://github.com/MikhailLebedev/MCU/blob/master/Images/Photos/led_circle/02.jpg" width="350">
+<img src="https://github.com/MikhailLebedev/MCU/blob/master/Images/Photos/led_circle/03.jpg" width="350">
+<img src="https://github.com/MikhailLebedev/MCU/blob/master/Images/Photos/led_circle/04.jpg" width="350">
+<img src="https://github.com/MikhailLebedev/MCU/blob/master/Images/Photos/led_circle/05.jpg" width="350">
+<img src="https://github.com/MikhailLebedev/MCU/blob/master/Images/Photos/led_circle/06.jpg" width="350">
+<img src="https://github.com/MikhailLebedev/MCU/blob/master/Images/Photos/led_circle/07.jpg" width="350">
+<img src="https://github.com/MikhailLebedev/MCU/blob/master/Images/Photos/led_circle/08.jpg" width="350">
+<img src="https://github.com/MikhailLebedev/MCU/blob/master/Images/Photos/led_circle/09.jpg" width="350">
+<img src="https://github.com/MikhailLebedev/MCU/blob/master/Images/Photos/led_circle/10.jpg" width="350">
+<img src="https://github.com/MikhailLebedev/MCU/blob/master/Images/Photos/led_circle/11.jpg" width="350">
+<img src="https://github.com/MikhailLebedev/MCU/blob/master/Images/Photos/led_circle/12.jpg" width="350">
+<img src="https://github.com/MikhailLebedev/MCU/blob/master/Images/Photos/led_circle/13.jpg" width="350">
+<img src="https://github.com/MikhailLebedev/MCU/blob/master/Images/Photos/led_circle/14.jpg" width="350">
+<img src="https://github.com/MikhailLebedev/MCU/blob/master/Images/Photos/led_circle/15.jpg" width="350">
+<img src="https://github.com/MikhailLebedev/MCU/blob/master/Images/Photos/led_circle/16.jpg" width="350">
+<img src="https://github.com/MikhailLebedev/MCU/blob/master/Images/Photos/led_circle/17.jpg" width="350">
+<img src="https://github.com/MikhailLebedev/MCU/blob/master/Images/Photos/led_tower/01.jpg" width="350">
+<img src="https://github.com/MikhailLebedev/MCU/blob/master/Images/Photos/led_tower/02.jpg" width="350">
+<img src="https://github.com/MikhailLebedev/MCU/blob/master/Images/Photos/led_tower/03.jpg" width="350">
+<img src="https://github.com/MikhailLebedev/MCU/blob/master/Images/Photos/led_tower/04.jpg" width="350">
+<img src="https://github.com/MikhailLebedev/MCU/blob/master/Images/Photos/led_tower/05.jpg" width="350">
+<img src="https://github.com/MikhailLebedev/MCU/blob/master/Images/Photos/led_tower/06.jpg" width="350">
+<img src="https://github.com/MikhailLebedev/MCU/blob/master/Images/Photos/led_tower/07.jpg" width="350">
+<img src="https://github.com/MikhailLebedev/MCU/blob/master/Images/Photos/led_tower/08.jpg" width="350">
+<img src="https://github.com/MikhailLebedev/MCU/blob/master/Images/Photos/led_tower/09.jpg" width="350">
+<img src="https://github.com/MikhailLebedev/MCU/blob/master/Images/Photos/led_tower/10.jpg" width="350">
+<img src="https://github.com/MikhailLebedev/MCU/blob/master/Images/Photos/led_tower/11.jpg" width="350">
+<img src="https://github.com/MikhailLebedev/MCU/blob/master/Images/Photos/led_tower/12.jpg" width="350">
+<img src="https://github.com/MikhailLebedev/MCU/blob/master/Images/Photos/led_tower/13.jpg" width="350">
+<img src="https://github.com/MikhailLebedev/MCU/blob/master/Images/Photos/led_tower/14.jpg" width="350">
+<img src="https://github.com/MikhailLebedev/MCU/blob/master/Images/Photos/led_tower/15.jpg" width="350">
+<img src="https://github.com/MikhailLebedev/MCU/blob/master/Images/Photos/led_tower/16.jpg" width="350">
+<img src="https://github.com/MikhailLebedev/MCU/blob/master/Images/Photos/led_tower/17.jpg" width="350">
+<img src="https://github.com/MikhailLebedev/MCU/blob/master/Images/Photos/led_tower/18.jpg" width="350">
+<img src="https://github.com/MikhailLebedev/MCU/blob/master/Images/Photos/led_tower/19.jpg" width="350">
+<img src="https://github.com/MikhailLebedev/MCU/blob/master/Images/Photos/led_tower/20.jpg" width="350">
