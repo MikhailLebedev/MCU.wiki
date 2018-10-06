@@ -1,7 +1,5 @@
-
 <img src="https://github.com/MikhailLebedev/MCU/blob/master/Images/Photos/led_tower/10.jpg" width="400">
-<img src="https://github.com/MikhailLebedev/MCU/blob/master/Images/Photos/led_tower/10.jpg)
-<img src="https://github.com/MikhailLebedev/MCU/blob/master/Images/Photos/led_circle/10.jpg)
+<img src="https://github.com/MikhailLebedev/MCU/blob/master/Images/Photos/led_circle/10.jpg" width="400">
 <img src="https://github.com/MikhailLebedev/MCU/blob/master/Images/Photos/led_circle/01.jpg)
 <img src="https://github.com/MikhailLebedev/MCU/blob/master/Images/Photos/led_circle/02.jpg)
 <img src="https://github.com/MikhailLebedev/MCU/blob/master/Images/Photos/led_circle/03.jpg)
